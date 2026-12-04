@@ -675,7 +675,7 @@ Consider using JDK 21 for building and testing.
     <profile>
       <id>coverage</id>
       <properties>
-        <jacoco.version>0.8.14</jacoco.version>
+        <jacoco.version>0.8.16</jacoco.version>
       </properties>
       <build>
         <plugins>
